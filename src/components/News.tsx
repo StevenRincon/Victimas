@@ -20,6 +20,21 @@ const News: React.FC = () => {
 
   const news = [
     {
+      title: "Convocatoria Manos que crean Paz",
+      summary:
+        "¡Su talento es el reflejo de su resiliencia en acción! 🕊️",
+      date: "2026/05/10",
+      category: "convocatorias",
+      type: "importante",
+      readTime: "6 min",
+      content:
+        "¡Su talento es el reflejo de su resiliencia en acción! 🕊️ \n\nLa Mesa Municipal de Víctimas en articulacion con la Secretaría de Gobierno de Nobsa te invitan este domingo 1️⃣0️⃣ de mayo a participar en la feria de emprendimiento “Manos que crean paz”. \n\n#OJO las inscripciones se cierran este martes 5️⃣ de mayo a las 5:00 p. m.  \n\nInscríbete YA en el ☎️ 3208469061 \n\nEn Nobsa, cada compra es un acto de paz y reconciliación.💛\n\nDesde la Secretaría de Gobierno extendemos esta convocaria a organizaciones sociales, comunidad víctima, juntas de acción comunal o sociedad civil organizada, este espacio es para ti. \n\nPostúlate antes del 13 de febrero y sigamos consolidando juntos a Nobsa como territorio de paz, ¡A Otro Nivel! ✌️🤍",
+      images: [
+        "/images/convotario10mqyo.jpeg",
+        
+      ],
+    },
+    {
       title:
         "Día Nacional de la Memoria y Solidaridad con las Víctimas del Conflicto Armado",
       summary:
