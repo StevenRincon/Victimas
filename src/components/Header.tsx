@@ -21,8 +21,7 @@ const Header: React.FC<HeaderProps> = ({
     { id: "mapa", label: "Mapa de Servicios", icon: MapPin },
     //{ id: "documentos", label: "Documentos" },
     { id: "noticias", label: "Eventos" },
-    { id: "testimonios", label: "Testimonios" },
-    { id: "preguntas", label: "Preguntas Frecuentes" },
+//    { id: "preguntas", label: "Preguntas Frecuentes" },
     //  { id: "contacto", label: "Contacto", icon: Phone },
   ];
 
