@@ -68,6 +68,22 @@ const Hero: React.FC<HeroProps> = ({ onSectionChange }) => {
           </div>
 
           <div className="flex flex-col md:flex-row justify-center gap-4 mb-12">
+            Paso a paso para obtener la libreta militar digital gratuita para víctimas del conflicto armado
+          </div>
+          <div className="mb-12">
+            <iframe
+              allow="clipboard-read; clipboard-write"
+              src="/docs/Ruta-libretas-militares.pdf"
+              title="Vista previa de Ruta de Atención"
+              className="mx-auto rounded-lg shadow-lg max-w-3xl w-full"
+              style={{
+                height: "1300px",
+                border: "none", // Sin bordes
+                overflow: "hidden", // Sin scrollbars
+              }}
+            />
+          </div>
+          <div className="flex flex-col md:flex-row justify-center gap-4 mb-12">
             INSTRUCTIVO CARPETA ESTIMULOS BOYACA GRANDE TIERRA DE PAZ 2026
           </div>
           <div className="mb-12">
