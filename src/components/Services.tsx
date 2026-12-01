@@ -32,7 +32,14 @@ const Services: React.FC = () => {
       name: "Vivienda",
       icon: Home,
       color: "bg-green-100 text-green-600",
-      services: ["Subsidios de vivienda", "Mejoramiento de vivienda"],
+      services: [ "Mejoramiento de vivienda"],
+    },
+    {
+      id: "umata",
+      name: "Asistencia Técnica (UMATA)",
+      icon: GraduationCap,
+      color: "bg-blue-100 text-blue-600",
+      services: ["Asesoría en agricultura", "Capacitación en técnicas agrícolas", "Asistencia veterinaria"],
     },
     {
       id: "empleo",
@@ -143,6 +150,8 @@ const Services: React.FC = () => {
                     <strong>
                       {selectedCategory === "vivienda"
                         ? "infraestructura@nobsa-boyaca.gov.co"
+                        : selectedCategory === "umata"
+                        ? "umata@nobsa-boyaca.gov.co"
                         : selectedCategory === "empleo"
                         ? "infraestructura@nobsa-boyaca.gov.co - umata@nobsa-boyaca.gov.co"
                         : selectedCategory === "salud"

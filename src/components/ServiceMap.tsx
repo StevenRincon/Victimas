@@ -8,7 +8,6 @@ const ServiceMap: React.FC = () => {
       type: "Punto de Atención Principal",
       address: "Plaza Principal, Nobsa, Boyacá",
       coordinates: "5.7685° N, 72.9417° O",
-      phone: "(608) 123-4567",
       hours: "Lunes a Viernes: 7:00 AM - 5:00 PM",
       services: [
         "Registro de víctimas",
@@ -22,7 +21,6 @@ const ServiceMap: React.FC = () => {
       type: "Defensoría del Pueblo",
       address: "Calle 12 #3-45, Nobsa",
       coordinates: "5.7690° N, 72.9420° O",
-      phone: "(608) 123-4568",
       hours: "Lunes a Viernes: 8:00 AM - 4:00 PM",
       services: ["Asesoría jurídica", "Derechos humanos", "Mediación"],
       color: "bg-green-500",
@@ -32,7 +30,6 @@ const ServiceMap: React.FC = () => {
       type: "Seguridad y Protección",
       address: "Carrera 8 #10-15, Nobsa",
       coordinates: "5.7700° N, 72.9425° O",
-      phone: "(608) 123-4569",
       hours: "24 horas",
       services: ["Seguridad", "Denuncias", "Protección"],
       color: "bg-yellow-500",
@@ -42,7 +39,6 @@ const ServiceMap: React.FC = () => {
       type: "Atención Médica",
       address: "Calle 10 #5-20, Nobsa",
       coordinates: "5.7675° N, 72.9410° O",
-      phone: "(608) 123-4570",
       hours: "Lunes a Viernes: 7:00 AM - 6:00 PM",
       services: ["Atención médica", "Salud mental", "Medicamentos"],
       color: "bg-red-500",
@@ -52,7 +48,6 @@ const ServiceMap: React.FC = () => {
       type: "Justicia",
       address: "Calle 13 #4-30, Nobsa",
       coordinates: "5.7695° N, 72.9430° O",
-      phone: "(608) 123-4571",
       hours: "Lunes a Viernes: 8:00 AM - 5:00 PM",
       services: ["Denuncias penales", "Investigación", "Justicia"],
       color: "bg-purple-500",
@@ -62,7 +57,6 @@ const ServiceMap: React.FC = () => {
       type: "Autoridad Local",
       address: "Carrera 7 #11-25, Nobsa",
       coordinates: "5.7680° N, 72.9415° O",
-      phone: "(608) 123-4572",
       hours: "Lunes a Viernes: 8:00 AM - 5:00 PM",
       services: ["Policía judicial", "Contravenciones", "Mediación"],
       color: "bg-orange-500",
@@ -137,10 +131,7 @@ const ServiceMap: React.FC = () => {
                     </div>
                   </div>
 
-                  <div className="flex items-center space-x-3">
-                    <Phone size={18} className="text-gray-500" />
-                    <p className="text-gray-700">{point.phone}</p>
-                  </div>
+                 
 
                   <div className="flex items-start space-x-3">
                     <Clock size={18} className="text-gray-500 mt-1" />

@@ -41,7 +41,6 @@ const Contact: React.FC = () => {
     {
       icon: Phone,
       title: 'Teléfono',
-      content: '(608) 123-4567',
       description: 'Llamadas locales y WhatsApp',
       color: 'bg-green-100 text-green-600'
     },

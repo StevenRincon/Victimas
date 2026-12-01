@@ -29,7 +29,6 @@ const Institutions: React.FC = () => {
       contact: {
         address:
           "Sede Nacional Carrera 85D No. 46A – 65 Complejo logístico San Cayetano Conmutador: +57 (601) 7965150",
-        phone: "+57 (601) 7965150",
         hours: "Lunes a Viernes: 8:00 AM - 4:00 PM",
         website: "www.unidadvictimas.gov.co",
       },
@@ -69,7 +68,7 @@ const Institutions: React.FC = () => {
       ],
       contact: {
         address: "Tunja, Boyacá",
-        phone: "+(57) 608742 0150",
+       
         hours: "Lunes a Viernes: 8:00 AM - 5:00 PM",
         website: "www.boyaca.gov.co",
       },
@@ -90,7 +89,6 @@ const Institutions: React.FC = () => {
       ],
       contact: {
         address: "Calle 4 No. 9-51 – Barrio Jerónimo Holguín",
-        phone: "(+57) 313 256 6436",
         hours: "Lunes a Viernes: 7:30 AM - 6:00 PM",
         website: "http://www.personeria-nobsa-boyaca.gov.co/",
       },
@@ -111,7 +109,6 @@ const Institutions: React.FC = () => {
       ],
       contact: {
         address: "Calle 4 No. 9-51 – Barrio Jerónimo Holguín",
-        phone: "(+57) 313 256 6436",
         hours: "Lunes a Viernes: 7:30 AM - 6:00 PM",
         website: "http://www.personeria-nobsa-boyaca.gov.co/",
       },
@@ -189,10 +186,7 @@ const Institutions: React.FC = () => {
                       </div>
                     ) : (
                       <div className="flex items-center space-x-3">
-                        <Phone size={18} className="text-gray-500" />
-                        <span className="text-gray-700">
-                          {institution.contact.phone}
-                        </span>
+                        
                       </div>
                     )}
 
